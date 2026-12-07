@@ -1,0 +1,37 @@
+'SixteenHourOmegaTuringCapstone.sound_refuter_universal_four_domain_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.tour_first_universal_asymmetry_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.three_impossibility_walls_unified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.wall1_edmonds_blossom_immunity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.wall2_universal_dfj_lp_blindness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.wall3_primal_gap_blocks_every_sound_root_cert' depends on axioms: [propext, Quot.sound]
+'SixteenHourOmegaTuringCapstone.active_turing_occam_dominance_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.sixteen_hour_honest_falsification_and_bug_forensics_ledger' depends on axioms: [propext]
+'SixteenHourOmegaTuringCapstone.sixteen_hour_21_paper_corpus_totals' does not depend on any axioms
+'SixteenHourOmegaTuringCapstone.closed_tour_lifts_to_split_tour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.atsp_relabeling_invariance' depends on axioms: [propext, Quot.sound]
+'SixteenHourOmegaTuringCapstone.neg_ctrl_unsound_refuter_breaks_domain1_bnb' depends on axioms: [propext, Quot.sound]
+'SixteenHourOmegaTuringCapstone.neg_ctrl_wall1_blossom_cannot_separate_cubic_3ec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.neg_ctrl_wall2_dfj_lp_cannot_separate_hypohamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.neg_ctrl_wall3_primal_gap_blocks_every_sound_root_cert' depends on axioms: [propext,
+ Quot.sound]
+'SixteenHourOmegaTuringCapstone.neg_ctrl_lemma2_memorizer_84T_nonpositive' does not depend on any axioms
+'SixteenHourOmegaTuringCapstone.neg_ctrl_shuffled_null_world_nonpositive' does not depend on any axioms
+'SixteenHourOmegaTuringCapstone.neg_ctrl_corpus_without_capstone_below_2000' does not depend on any axioms

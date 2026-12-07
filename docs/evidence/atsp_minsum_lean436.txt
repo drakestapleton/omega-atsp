@@ -1,0 +1,119 @@
+'ExactMinSumAtsp48.perm_injective' does not depend on any axioms
+'ExactMinSumAtsp48.perm_surjective' does not depend on any axioms
+'ExactMinSumAtsp48.perm_bijective' does not depend on any axioms
+'ExactMinSumAtsp48.perm_inv_bijective' does not depend on any axioms
+'ExactMinSumAtsp48.finSumInt_congr' does not depend on any axioms
+'ExactMinSumAtsp48.finSumInt_add' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.finSumInt_sub' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.finSumInt_nonneg' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.finSumInt_single_le_of_nonneg' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.skipFin_ne' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.skipFin_unskipFin' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.finSumInt_skip' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.finSumInt_comp_bijective' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.iter_add' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.iter_conj' does not depend on any axioms
+'ExactMinSumAtsp48.tour_mono' does not depend on any axioms
+'ExactMinSumAtsp48.hasTour_mono' does not depend on any axioms
+'ExactMinSumAtsp48.exact_opt_unique' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.hungarian_reduced_cost_cycle_cover_identity' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.hungarian_reduced_cost_tour_identity' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.exact_opt_ge_lbAP' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.tour_arc_reduced_cost_le_gap' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.improving_tour_lies_in_reduced_cost_digraph' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.opt_tour_lies_in_inclusive_boundary' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.rcImprovingDigraph_monotone' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.rcImprovingDigraph_subset_inclusive' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.soundRefuter_refutes' does not depend on any axioms
+'ExactMinSumAtsp48.soundRefuter_and_combinator' depends on axioms: [propext]
+'ExactMinSumAtsp48.reduced_cost_v20star_pruning_sound' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.reduced_cost_preprocessed_refuter_pruning_sound' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.root_primal_v20star_optimality_certificate' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.primal_gap_root_certification_necessity' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.sound_root_cert_requires_zero_primal_gap' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.incumbent_drop_global_recheck_sound' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.repair_disj_v20star_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactMinSumAtsp48.closed_to_open_antipodal_split_sound' does not depend on any axioms
+'ExactMinSumAtsp48.two_split_antipodal_refuter_sound' depends on axioms: [propext]
+'ExactMinSumAtsp48.relabel_dual_feasible_iff' depends on axioms: [propext]
+'ExactMinSumAtsp48.relabel_lbAP_eq' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.relabel_rcImprovingDigraph_comm' does not depend on any axioms
+'ExactMinSumAtsp48.relabel_tour_cost_eq' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.relabel_hamTour_of' depends on axioms: [propext]
+'ExactMinSumAtsp48.relabel_hamTour_iff' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.relabel_hasTour_iff' depends on axioms: [propext]
+'ExactMinSumAtsp48.atsp_relabeling_invariance' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.w6_lbAP_eq_60' does not depend on any axioms
+'ExactMinSumAtsp48.w6_dual_feasible' does not depend on any axioms
+'ExactMinSumAtsp48.w6_optTour_hamiltonian' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.w6_optTour_cost_eq_100' does not depend on any axioms
+'ExactMinSumAtsp48.w6_cycleCover_valid_cost_60' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.w6_rc40_closed_left_component' does not depend on any axioms
+'ExactMinSumAtsp48.w6_rc40_not_hasTour' depends on axioms: [propext]
+'ExactMinSumAtsp48.witness6_root_optimality_cert' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.witness6_primal_gap_blocks_root_cert' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.v25_atsp48_dataset_certification' does not depend on any axioms
+'ExactMinSumAtsp48.v25_solver_static_purity_invariants' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a0_family_sum_exact' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a2_family_sum_exact' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a3_family_sum_exact' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a4r_family_sum_exact' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a4a_family_sum_exact' does not depend on any axioms
+'ExactMinSumAtsp48.v25_all_solvers_row_conservation' does not depend on any axioms
+'ExactMinSumAtsp48.v25_perm120_relabeling_zero_defect' does not depend on any axioms
+'ExactMinSumAtsp48.v25_zero_trust_784_tours_verified' does not depend on any axioms
+'ExactMinSumAtsp48.v25_pairwise_10_of_10_zero_disagreement' does not depend on any axioms
+'ExactMinSumAtsp48.v25_root_proof_speedup_highlights' does not depend on any axioms
+'ExactMinSumAtsp48.v25_exclusive_a4_breakthroughs' does not depend on any axioms
+'ExactMinSumAtsp48.v25_s2_sum_opt_exact_diff_identity' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a4_root_champion_and_zero_defect' does not depend on any axioms
+'ExactMinSumAtsp48.v25_a4_adaptive_honest_drop' does not depend on any axioms
+'ExactMinSumAtsp48.mdl_pairwise_margin_baseline_invariant' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.mdl_equal_nll_shorter_bits_wins' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.v25_boundary_all_rows_consistent' does not depend on any axioms
+'ExactMinSumAtsp48.v25_boundary_zero_fn_across_720_tour_evals' does not depend on any axioms
+'ExactMinSumAtsp48.v25_boundary_constant_emp_unif_shift' does not depend on any axioms
+'ExactMinSumAtsp48.v25_rc_boundary_turing_ladder' does not depend on any axioms
+'ExactMinSumAtsp48.v25_spark_all_trial_brackets_valid' does not depend on any axioms
+'ExactMinSumAtsp48.v25_spark_cpu9_stability_and_family_median_agreement' does not depend on any axioms
+'ExactMinSumAtsp48.v25_spark_a4_root_zero_overlap_trial_dominance' does not depend on any axioms
+'ExactMinSumAtsp48.v25_prefreeze_selftest_11_cases_valid' does not depend on any axioms
+'ExactMinSumAtsp48.v25_prefreeze_regression_and_perm200_totals' does not depend on any axioms
+'ExactMinSumAtsp48.v25_cross_host_parity_manifest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_infeasible_dual_breaks_ap_lower_bound' depends on axioms: [propext]
+'ExactMinSumAtsp48.neg_ctrl_non_hamiltonian_cycle_cover_not_tour' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_primal_gap_blocks_every_sound_root_certifier' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_unsound_refuter_prunes_optimal_tour' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_inclusive_boundary_never_refutable_by_sound_refuter' depends on axioms: [propext,
+ Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_non_bijective_map_breaks_atsp_relabeling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactMinSumAtsp48.neg_ctrl_a4_adaptive_slower_despite_fewer_nodes' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_a4_adaptive_slower_every_family_spark_cpu9' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_a4_adaptive_three_timeout_regressions_vs_a4_root' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_root_cert_gap_66_instances' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_a4_root_loses_two_s2_n48_giants_to_a4_adaptive' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_a4_root_slower_on_s1_vs_a3_and_s4_vs_a2_a3' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_v20star_44_irreducible_boundary_misses' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_ref_v17_loses_6t_mdl_to_v20star' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_cal9_absolute_turing_negative_honesty' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_lemma2_memorizer_nonpositive' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_shuffled_null_world_nonpositive' does not depend on any axioms
+'ExactMinSumAtsp48.neg_ctrl_incomplete_solvers_16_common_timeouts' does not depend on any axioms
+'ExactMinSumAtsp48.zero_gap_tour_immediately_optimal' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.rcImprovingDigraph_nonpos_gap_empty' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.tightening_ub_shrinks_improving_digraph' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.opt_tour_total_reduced_cost_eq_gap' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.dual_feasible_subgraph_inherit' does not depend on any axioms
+'ExactMinSumAtsp48.bnb_child_opt_ge_parent_opt' does not depend on any axioms
+'ExactMinSumAtsp48.bnb_exhaustive_split_preserves_lb' does not depend on any axioms
+'ExactMinSumAtsp48.dual_gauge_shift_invariant' depends on axioms: [propext, Quot.sound]
+'ExactMinSumAtsp48.budget_guarded_refuter_sound' depends on axioms: [propext]
+'ExactMinSumAtsp48.tour_first_gate_preserves_soundness' does not depend on any axioms
+'ExactMinSumAtsp48.v25_s1_s4_family_node_reductions_a4_root' does not depend on any axioms
+'ExactMinSumAtsp48.v25_s2_s3_lowest_ops_a4_root' does not depend on any axioms
+'ExactMinSumAtsp48.v25_s1_s4_full_30_of_30_agreement' does not depend on any axioms
+'ExactMinSumAtsp48.v25_s2_s3_cross_solver_sum_opt_identities' does not depend on any axioms
+'ExactMinSumAtsp48.v25_root_proof_upside_ratio' does not depend on any axioms
+'ExactMinSumAtsp48.v25_boundary_catch_progression' does not depend on any axioms
