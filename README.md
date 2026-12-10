@@ -2,11 +2,18 @@
 
 # omega-atsp
 
-**Autonomously Invented Exact Asymmetric Traveling Salesman Problem (ATSP) Solver & Public TSPLIB95 Logistics Suite in 100% Pure Seeded Omega (`OM-2`)**
+**Loop 3 Permissionless Scoreboards: Autonomously Invented Exact Asymmetric Traveling Salesman Problem (ATSP) Solver & Public TSPLIB95 Suite in 100% Pure Seeded Omega (`OM-2`)**
 
 > **Zero-Ask Open-Source Pledge:** Nothing for sale, no login, no email wall, no waitlist, no telemetry, no trackers, no C/GCC/Python/floating-point dependencies in the solver or verifier. Verify every tour, checksum, and Lean 4 theorem offline on your own machine in seconds.
 
 ---
+
+## Machine-Native Habitat & Loop 3 Positioning (Permissionless Scoreboards, Not Gatekeepers)
+
+`omega-atsp` is the exact combinatorial optimization scoreboard engine inside the **Machine-Native Habitat & Closed-Loop Compounding** stack — an AlphaZero-style deterministic self-play environment for AI agents on bare silicon.
+
+- **Loop 3 (Permissionless Scoreboards, Not Gatekeepers):** Zero cold-outreach pitches to skeptical maintainers and zero waiting in line for journal peer review. External credibility comes strictly from self-verifying, permissionless exact optima on canonical public optimization leaderboards (TSPLIB95 / ATSP) and reproducible single-command offline verification challenges (`sh verify.sh`).
+- **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`40/40` Lean 4 `neg_ctrl_*` + `3/3` broken-tour tamper kills per instance), multi-node bit-exact MacBook ARM64 == DGX Spark AArch64 parity, `gpu_verdict: NOT_RUN` (`CPU_ONLY`), and explicit `OUT_OF_RANGE` / `BUDGET_EXHAUSTED` / `NOT_QUALIFIED` boundaries.
 
 ## What This Unlocks
 
