@@ -50,7 +50,7 @@ Measured with the unmodified frozen Paper #372 solver (`src/v29_atsp64_solver.om
 
 ## Verify It Yourself Today (1-Command Quickstart)
 
-Prerequisites: Pure-Omega compiler [`omc`](https://interplane.io/drakestapleton/omega-mv) and [`omega-inspector`](https://github.com/drakestapleton/omega-inspector) (on Apple Silicon macOS via Homebrew: `brew tap drakestapleton/omega https://interplane.io/drakestapleton/homebrew-omega.git && brew install omc omega-inspector`).
+Prerequisites: Pure-Omega compiler [`omc`](https://github.com/drakestapleton/omega-mv) and [`omega-inspector`](https://github.com/drakestapleton/omega-inspector) (prebuilt `omc`: [omega-compiler releases](https://github.com/drakestapleton/omega-compiler/releases/latest)).
 
 ```sh
 sh verify.sh
